@@ -151,6 +151,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 ### AI
 
 - [Moltworker](https://github.com/cloudflare/moltworker) - Run Moltbot (formely Clawdbot) on Cloudflare Workers.
+- [HelpPuff](https://github.com/knowtific/helppuff) - Open-source AI chat widget for websites with a knowledge base learned from your site, live chat and a leads dashboard, deployed to your own account with one CLI command.
 
 ## Other
 
