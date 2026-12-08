@@ -82,6 +82,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [Official OSS Apps](https://github.com/cloudflare-apps) - Collection of official apps.
 - [Logflare](https://github.com/Logflare/cloudflare-app) - Log management & event analytics.
 - [OpWork.dev](https://github.com/hisorange/opwork) - Self hosted CloudFlare workers management platform.
+- [Paper Generals](https://github.com/hehehai/papergenerals) - Open-source (Apache-2.0) hand-drawn Chess & Xiangqi web app built on Cloudflare Workers, D1, and R2.
 
 ## Workers
 
