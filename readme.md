@@ -151,6 +151,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 ### AI
 
 - [Moltworker](https://github.com/cloudflare/moltworker) - Run Moltbot (formely Clawdbot) on Cloudflare Workers.
+- [money-doc-ops-api & MCP](https://github.com/mheci/money-doc-ops-mcp) - Zero-dependency Cloudflare Workers API and stdio MCP server for PII/secret redaction, email thread cleaning, and structured invoice extraction.
 
 ## Other
 
