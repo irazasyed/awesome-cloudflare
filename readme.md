@@ -151,6 +151,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 ### AI
 
 - [Moltworker](https://github.com/cloudflare/moltworker) - Run Moltbot (formely Clawdbot) on Cloudflare Workers.
+- [Holosol](https://github.com/staccDOTsol/holosol-iaas) - Cloudflare Workers HTTP 402 (x402 v2) multi-chain SuperRPC, Streamable HTTP MCP server (`https://holosol.xyz/mcp`), and real-time SSE Pulse gateway (`https://holosol.xyz/pulse`) for autonomous AI agents.
 
 ## Other
 
