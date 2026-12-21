@@ -103,6 +103,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [GitHub Action](https://github.com/cpilsworth/cloudflare-worker-action) - Deploy a worker on push to the master branch.
 - [Workers KV Viewer](https://github.com/jroyal/cloudflare-workers-kv-viewer) - CLI based interactive viewer for workers KV storage.
 - [Redirect Management](https://forwarding.app) - Generate redirect worker.
+- [VPNDetection Worker](https://github.com/vpndetection-io/cloudflare-plugin) - Blocks VPNs, proxies and Tor at the edge before a request reaches the site, with a deploy button.
 
 ### Recipes
 
