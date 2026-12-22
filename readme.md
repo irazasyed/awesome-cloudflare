@@ -103,6 +103,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [GitHub Action](https://github.com/cpilsworth/cloudflare-worker-action) - Deploy a worker on push to the master branch.
 - [Workers KV Viewer](https://github.com/jroyal/cloudflare-workers-kv-viewer) - CLI based interactive viewer for workers KV storage.
 - [Redirect Management](https://forwarding.app) - Generate redirect worker.
+- [Domain Audit Starter](https://github.com/timothee1981/domain-audit-starter) - Free open-source DNS email deliverability (SPF/DMARC/DKIM) & AI-search (/llms.txt, JSON-LD) auditor built on Cloudflare Workers with bulk CSV check and live SVG score badges.
 
 ### Recipes
 
