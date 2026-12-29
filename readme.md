@@ -103,6 +103,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [GitHub Action](https://github.com/cpilsworth/cloudflare-worker-action) - Deploy a worker on push to the master branch.
 - [Workers KV Viewer](https://github.com/jroyal/cloudflare-workers-kv-viewer) - CLI based interactive viewer for workers KV storage.
 - [Redirect Management](https://forwarding.app) - Generate redirect worker.
+- [ApdexEdge Core](https://github.com/apdexedge/apdexedge-core) - Zero-dependency Cloudflare Workers TypeScript primitives for deterministic p50/p95/p99 latency, Apdex SLA scoring, SSRF URL guards, and constant-time Web Crypto HMAC-SHA256 verification.
 
 ### Recipes
 
