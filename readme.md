@@ -82,6 +82,7 @@ Cloudflare provides content delivery network (CDN) services, DDoS mitigation, In
 - [Official OSS Apps](https://github.com/cloudflare-apps) - Collection of official apps.
 - [Logflare](https://github.com/Logflare/cloudflare-app) - Log management & event analytics.
 - [OpWork.dev](https://github.com/hisorange/opwork) - Self hosted CloudFlare workers management platform.
+- [Cloudmail](https://github.com/ferdousbhai/cloudmail) - Self-hosted custom-domain email (`*@domain`) with HEY-style sender screening, web PWA, CLI, native Linux/macOS apps, and remote MCP.
 
 ## Workers
 
